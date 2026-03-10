@@ -1,0 +1,101 @@
+fecha,equipo_local,equipo_visitante,goles_local,goles_visitante,posesion_local_%,posesion_visitante_%,tiros_arco_local,tiros_arco_visitante,estadio
+2025-01-01,Academia FC,Atlético Norte,1,4,43,57,4,6,Estadio Central
+2025-01-04,Juventud Central,Atlético Norte,1,3,42,58,5,3,Estadio Municipal San Vicente
+2025-01-07,Real Montaña,Sport Villa,2,5,41,59,5,3,Estadio Atlético Norte
+2025-01-10,Deportivo Andinos,Unión del Sur,2,4,57,43,10,9,Estadio Central
+2025-01-13,Juventud Central,Cebollitas SV,3,4,55,45,3,11,Estadio Atlético Norte
+2025-01-16,Real Montaña,Sport Villa,5,5,40,60,5,12,Estadio del Sur
+2025-01-19,Atlético Norte,Academia FC,3,3,43,57,5,8,Estadio Central
+2025-01-22,Deportivo Andinos,Sport Villa,5,1,40,60,3,6,Estadio del Sur
+2025-01-25,Cebollitas SV,Deportivo Andinos,0,0,45,55,5,3,Estadio Montaña
+2025-01-28,Deportivo Andinos,Real Montaña,3,1,43,57,10,8,Estadio Municipal San Vicente
+2025-01-31,Deportivo Andinos,Sport Villa,3,2,41,59,6,1,Estadio Atlético Norte
+2025-02-03,Atlético Norte,Sport Villa,0,5,48,52,7,9,Estadio Municipal San Vicente
+2025-02-06,Cebollitas SV,Atlético Norte,4,0,40,60,8,5,Estadio Central
+2025-02-09,Sport Villa,Deportivo Andinos,4,2,45,55,9,11,Estadio Atlético Norte
+2025-02-12,Cebollitas SV,Atlético Norte,4,0,56,44,8,6,Estadio del Sur
+2025-02-15,Unión del Sur,Deportivo Andinos,5,1,59,41,11,3,Estadio Central
+2025-02-18,Unión del Sur,Juventud Central,2,0,46,54,8,8,Estadio Central
+2025-02-21,Unión del Sur,Deportivo Andinos,3,2,59,41,6,10,Estadio Montaña
+2025-02-24,Real Montaña,Academia FC,2,0,56,44,5,7,Estadio del Sur
+2025-02-27,Cebollitas SV,Real Montaña,0,3,46,54,4,12,Estadio Atlético Norte
+2025-03-02,Cebollitas SV,Atlético Norte,4,5,54,46,10,1,Estadio Montaña
+2025-03-05,Real Montaña,Juventud Central,5,4,50,50,5,11,Estadio Montaña
+2025-03-08,Real Montaña,Cebollitas SV,2,5,59,41,2,10,Estadio Montaña
+2025-03-11,Juventud Central,Unión del Sur,1,1,49,51,7,9,Estadio del Sur
+2025-03-14,Academia FC,Atlético Norte,1,5,55,45,6,11,Estadio Central
+2025-03-17,Cebollitas SV,Academia FC,4,0,50,50,8,12,Estadio Municipal San Vicente
+2025-03-20,Academia FC,Cebollitas SV,3,4,46,54,2,3,Estadio Central
+2025-03-23,Real Montaña,Cebollitas SV,0,2,57,43,11,10,Estadio del Sur
+2025-03-26,Atlético Norte,Unión del Sur,5,3,46,54,9,9,Estadio Central
+2025-03-29,Sport Villa,Unión del Sur,2,1,59,41,1,1,Estadio Central
+2025-04-01,Atlético Norte,Juventud Central,5,1,57,43,9,3,Estadio del Sur
+2025-04-04,Unión del Sur,Deportivo Andinos,3,5,48,52,10,8,Estadio Atlético Norte
+2025-04-07,Juventud Central,Deportivo Andinos,0,0,40,60,11,12,Estadio Atlético Norte
+2025-04-10,Academia FC,Real Montaña,2,4,56,44,4,12,Estadio del Sur
+2025-04-13,Sport Villa,Atlético Norte,2,0,50,50,1,9,Estadio Central
+2025-04-16,Deportivo Andinos,Sport Villa,2,3,52,48,7,1,Estadio del Sur
+2025-04-19,Academia FC,Sport Villa,3,1,57,43,5,8,Estadio Montaña
+2025-04-22,Atlético Norte,Sport Villa,2,4,47,53,9,3,Estadio Municipal San Vicente
+2025-04-25,Academia FC,Cebollitas SV,5,0,43,57,7,2,Estadio Central
+2025-04-28,Deportivo Andinos,Sport Villa,1,5,47,53,8,12,Estadio Municipal San Vicente
+2025-05-01,Unión del Sur,Academia FC,0,1,47,53,10,4,Estadio Atlético Norte
+2025-05-04,Juventud Central,Academia FC,5,1,59,41,3,8,Estadio del Sur
+2025-05-07,Unión del Sur,Sport Villa,3,1,47,53,12,4,Estadio del Sur
+2025-05-10,Academia FC,Juventud Central,5,2,50,50,12,1,Estadio del Sur
+2025-05-13,Sport Villa,Real Montaña,4,4,46,54,7,2,Estadio Central
+2025-05-16,Cebollitas SV,Real Montaña,0,2,60,40,1,2,Estadio Central
+2025-05-19,Juventud Central,Academia FC,3,1,44,56,12,7,Estadio Municipal San Vicente
+2025-05-22,Cebollitas SV,Real Montaña,2,3,41,59,11,1,Estadio Central
+2025-05-25,Deportivo Andinos,Sport Villa,3,1,53,47,6,10,Estadio Municipal San Vicente
+2025-05-28,Juventud Central,Academia FC,5,4,56,44,6,10,Estadio Atlético Norte
+2025-05-31,Juventud Central,Unión del Sur,4,3,57,43,12,9,Estadio Montaña
+2025-06-03,Atlético Norte,Unión del Sur,3,3,49,51,2,7,Estadio Montaña
+2025-06-06,Cebollitas SV,Academia FC,1,1,50,50,1,2,Estadio Montaña
+2025-06-09,Atlético Norte,Academia FC,4,4,57,43,1,10,Estadio Central
+2025-06-12,Juventud Central,Sport Villa,2,3,53,47,4,7,Estadio Municipal San Vicente
+2025-06-15,Cebollitas SV,Juventud Central,3,4,52,48,7,5,Estadio del Sur
+2025-06-18,Juventud Central,Academia FC,3,5,60,40,8,10,Estadio Municipal San Vicente
+2025-06-21,Academia FC,Cebollitas SV,5,1,51,49,6,2,Estadio Atlético Norte
+2025-06-24,Cebollitas SV,Real Montaña,1,1,53,47,3,6,Estadio Atlético Norte
+2025-06-27,Juventud Central,Deportivo Andinos,3,5,56,44,2,10,Estadio Montaña
+2025-06-30,Real Montaña,Unión del Sur,0,3,52,48,5,5,Estadio Montaña
+2025-07-03,Deportivo Andinos,Sport Villa,4,4,49,51,12,12,Estadio del Sur
+2025-07-06,Real Montaña,Academia FC,3,2,43,57,9,4,Estadio Atlético Norte
+2025-07-09,Unión del Sur,Cebollitas SV,3,3,45,55,7,12,Estadio del Sur
+2025-07-12,Academia FC,Real Montaña,2,2,43,57,12,12,Estadio Montaña
+2025-07-15,Cebollitas SV,Academia FC,3,5,59,41,1,6,Estadio del Sur
+2025-07-18,Deportivo Andinos,Real Montaña,5,4,45,55,2,4,Estadio Municipal San Vicente
+2025-07-21,Unión del Sur,Sport Villa,2,0,51,49,12,5,Estadio Montaña
+2025-07-24,Sport Villa,Cebollitas SV,3,1,50,50,12,6,Estadio Atlético Norte
+2025-07-27,Academia FC,Deportivo Andinos,1,2,42,58,4,4,Estadio Municipal San Vicente
+2025-07-30,Unión del Sur,Real Montaña,4,4,60,40,5,9,Estadio del Sur
+2025-08-02,Cebollitas SV,Sport Villa,5,0,43,57,2,8,Estadio Atlético Norte
+2025-08-05,Deportivo Andinos,Real Montaña,0,1,58,42,12,12,Estadio Montaña
+2025-08-08,Atlético Norte,Real Montaña,2,4,55,45,1,2,Estadio Montaña
+2025-08-11,Unión del Sur,Juventud Central,1,2,57,43,10,11,Estadio Atlético Norte
+2025-08-14,Unión del Sur,Deportivo Andinos,2,1,51,49,6,10,Estadio Atlético Norte
+2025-08-17,Academia FC,Real Montaña,4,2,47,53,5,12,Estadio del Sur
+2025-08-20,Juventud Central,Atlético Norte,5,3,41,59,11,3,Estadio Atlético Norte
+2025-08-23,Unión del Sur,Juventud Central,0,3,48,52,9,9,Estadio del Sur
+2025-08-26,Cebollitas SV,Juventud Central,4,4,44,56,9,10,Estadio Atlético Norte
+2025-08-29,Atlético Norte,Deportivo Andinos,4,2,46,54,3,9,Estadio Atlético Norte
+2025-09-01,Sport Villa,Atlético Norte,4,3,44,56,6,3,Estadio Atlético Norte
+2025-09-04,Unión del Sur,Sport Villa,2,4,47,53,3,2,Estadio Atlético Norte
+2025-09-07,Cebollitas SV,Sport Villa,0,0,50,50,3,11,Estadio del Sur
+2025-09-10,Cebollitas SV,Real Montaña,0,2,57,43,5,7,Estadio Central
+2025-09-13,Unión del Sur,Sport Villa,5,3,53,47,2,5,Estadio Montaña
+2025-09-16,Atlético Norte,Sport Villa,2,3,59,41,3,12,Estadio Montaña
+2025-09-19,Atlético Norte,Deportivo Andinos,4,1,41,59,5,3,Estadio Montaña
+2025-09-22,Cebollitas SV,Deportivo Andinos,3,0,45,55,7,2,Estadio Central
+2025-09-25,Unión del Sur,Sport Villa,0,5,45,55,4,7,Estadio Atlético Norte
+2025-09-28,Unión del Sur,Juventud Central,2,1,53,47,11,4,Estadio Atlético Norte
+2025-10-01,Unión del Sur,Cebollitas SV,3,1,41,59,6,5,Estadio Central
+2025-10-04,Real Montaña,Atlético Norte,1,2,50,50,2,8,Estadio Atlético Norte
+2025-10-07,Academia FC,Sport Villa,2,2,46,54,9,5,Estadio Central
+2025-10-10,Academia FC,Juventud Central,0,1,48,52,7,4,Estadio Municipal San Vicente
+2025-10-13,Cebollitas SV,Real Montaña,2,0,42,58,4,10,Estadio Atlético Norte
+2025-10-16,Unión del Sur,Atlético Norte,1,1,56,44,3,5,Estadio del Sur
+2025-10-19,Academia FC,Deportivo Andinos,2,0,51,49,3,12,Estadio Municipal San Vicente
+2025-10-22,Deportivo Andinos,Real Montaña,3,2,52,48,8,3,Estadio Atlético Norte
+2025-10-25,Atlético Norte,Academia FC,2,3,40,60,12,11,Estadio del Sur
